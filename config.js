@@ -24,9 +24,10 @@ window.SITE = {
   hours: "",       // e.g. "Mon–Sat · 7am–6pm"
   licenseLine: "", // e.g. "Licensed & insured · License #12345"
 
-  // Optional. Path to the owner-approved logo file, e.g. "images/logo.png".
-  // While empty, a stand-in mark drawn in the brand colours is used.
-  logoSrc: "",
+  // Company logo. logoMarkSrc is the emblem without the tagline (used small
+  // in the header); logoSrc is the full logo (used in the footer).
+  logoMarkSrc: "images/logo-mark.jpg",
+  logoSrc: "images/logo.jpg",
 
   // Optional project photos. Put image files in /images and list them here.
   // The "Recent work" section stays hidden while this list is empty.

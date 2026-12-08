@@ -20,14 +20,21 @@
   $all("[data-mail]").forEach(function (a) { a.href = "mailto:" + S.email; });
   $all("[data-fb]").forEach(function (a) { a.href = S.facebookUrl; });
 
-  if (S.logoSrc) {
+  var markSrc = S.logoMarkSrc || S.logoSrc;
+  if (markSrc) {
     var brand = document.getElementById("brand");
     var logo = document.createElement("img");
-    logo.src = S.logoSrc;
+    logo.src = markSrc;
     logo.alt = S.name;
     logo.className = "brand-logo";
     brand.textContent = "";
     brand.appendChild(logo);
+  }
+  var footerLogo = document.getElementById("footer-logo");
+  if (S.logoSrc) {
+    footerLogo.src = S.logoSrc;
+    footerLogo.alt = S.name + " — " + S.tagline;
+    footerLogo.hidden = false;
   }
 
   document.getElementById("preview-ribbon").hidden = !S.isPreview;
