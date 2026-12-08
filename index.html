@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A's Contractor Services — Remodeling, Roofing, Repairs &amp; Concrete</title>
+  <meta name="description" content="A's Contractor Services handles remodeling, roofing and exteriors, handyman repairs, and concrete and outdoor work. Request a quote online or call today.">
+  <meta name="theme-color" content="#14202b">
+  <meta property="og:title" content="A's Contractor Services">
+  <meta property="og:description" content="Remodeling, roofing and exteriors, handyman repairs, concrete and outdoor work. Request a quote.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="preview-ribbon" id="preview-ribbon" hidden>
+    Preview build — phone, email and service area are placeholders.
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="A's Contractor Services — home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="6" fill="currentColor"/>
+          <path d="M8 31 20 8l12 23h-6.2l-1.9-4.1h-7.8L14.2 31zm10.2-8.6h3.6L20 18.2z" fill="#14202b"/>
+        </svg>
+        <span class="brand-text"><strong>A's</strong> Contractor Services</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav">
+        <span class="sr-only">Menu</span>
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#process">How it works</a>
+        <a href="#work" data-show-if="gallery">Recent work</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-phone" data-tel href="#quote"><span data-bind="phoneDisplay"></span></a>
+        <a class="btn btn-accent btn-sm" href="#quote">Get a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span data-bind="serviceArea"></span></p>
+          <h1>One contractor for the whole&nbsp;house.</h1>
+          <p class="lede">Remodels, roofing, repairs and concrete — inside and out. Tell us what you need done and we'll come take a look.</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#quote">Request a quote</a>
+            <a class="btn btn-ghost" data-tel href="#quote">Call <span data-bind="phoneDisplay"></span></a>
+          </div>
+          <p class="hero-meta"><span data-bind="hours"></span><span data-show-if="licenseLine"> · <span data-bind="licenseLine"></span></span></p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 420" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <!-- ground -->
+            <path class="thin" d="M10 372h500"/>
+            <path class="dash" d="M10 392h500"/>
+            <!-- house body -->
+            <path class="bold" d="M96 372V196l164-118 164 118v176"/>
+            <path class="bold" d="M70 214 260 76l190 138"/>
+            <!-- chimney -->
+            <path d="M356 146V96h36v76"/>
+            <!-- door -->
+            <path d="M232 372V272h56v100"/>
+            <circle cx="278" cy="324" r="3"/>
+            <!-- windows -->
+            <rect x="128" y="236" width="68" height="64"/>
+            <path class="thin" d="M162 236v64M128 268h68"/>
+            <rect x="324" y="236" width="68" height="64"/>
+            <path class="thin" d="M358 236v64M324 268h68"/>
+            <circle cx="260" cy="168" r="22"/>
+            <path class="thin" d="M260 146v44M238 168h44"/>
+            <!-- roof hatch -->
+            <path class="thin" d="M150 170l22-16M190 141l22-16M330 141l-22-16M370 170l-22-16"/>
+            <!-- dimension lines -->
+            <path class="dim" d="M96 404h328M96 398v12M424 398v12"/>
+            <path class="dim" d="M474 78v294M468 78h12M468 372h12"/>
+            <text x="260" y="418" text-anchor="middle">FRONT ELEVATION</text>
+            <!-- callouts -->
+            <path class="dim" d="M392 110h56"/><circle class="node" cx="392" cy="110" r="4"/>
+            <text x="452" y="114">01</text>
+            <path class="dim" d="M196 268H40"/><circle class="node" cx="196" cy="268" r="4"/>
+            <text x="18" y="272">02</text>
+            <path class="dim" d="M260 330H40"/><circle class="node" cx="232" cy="330" r="4"/>
+            <text x="18" y="334">03</text>
+            <path class="dim" d="M150 372v-22H40"/><circle class="node" cx="150" cy="372" r="4"/>
+            <text x="18" y="354">04</text>
+          </svg>
+          <ol class="callouts">
+            <li><b>01</b> Roofing &amp; exteriors</li>
+            <li><b>02</b> Remodeling</li>
+            <li><b>03</b> Repairs</li>
+            <li><b>04</b> Concrete &amp; outdoor</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">What we do</p>
+          <h2>Four trades, one phone call.</h2>
+          <p>No juggling separate crews for separate jobs. If it's part of your home or property, there's a good chance we handle it.</p>
+        </header>
+
+        <div class="services">
+          <article class="service">
+            <span class="service-no">01</span>
+            <h3>Exterior &amp; roofing</h3>
+            <p>Keep the weather out and the curb appeal up.</p>
+            <ul>
+              <li>Roof repair &amp; replacement</li>
+              <li>Siding, soffit &amp; fascia</li>
+              <li>Decks, porches &amp; fences</li>
+              <li>Windows, doors &amp; gutters</li>
+            </ul>
+          </article>
+          <article class="service">
+            <span class="service-no">02</span>
+            <h3>Remodeling &amp; renovation</h3>
+            <p>Rooms rebuilt around the way you actually live.</p>
+            <ul>
+              <li>Kitchens &amp; bathrooms</li>
+              <li>Basement finishing</li>
+              <li>Room additions</li>
+              <li>Flooring, trim &amp; interior finish</li>
+            </ul>
+          </article>
+          <article class="service">
+            <span class="service-no">03</span>
+            <h3>Handyman &amp; repairs</h3>
+            <p>The list that never seems to get shorter — handled.</p>
+            <ul>
+              <li>Drywall patching &amp; painting</li>
+              <li>Door, cabinet &amp; fixture installs</li>
+              <li>Rot, leak &amp; water-damage repair</li>
+              <li>Small jobs &amp; punch lists</li>
+            </ul>
+          </article>
+          <article class="service">
+            <span class="service-no">04</span>
+            <h3>Concrete &amp; outdoor</h3>
+            <p>Solid ground under everything else.</p>
+            <ul>
+              <li>Driveways &amp; sidewalks</li>
+              <li>Patios, slabs &amp; steps</li>
+              <li>Grading &amp; drainage</li>
+              <li>Landscaping &amp; cleanup</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="services-note">Don't see your project? <a href="#quote">Ask anyway</a> — if we can't do it, we'll tell you straight.</p>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section section-dark" id="process">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>From first call to final walkthrough.</h2>
+        </header>
+        <ol class="steps">
+          <li>
+            <h3>Tell us about the job</h3>
+            <p>Send the form below or call. A few lines about what you need is plenty to start.</p>
+          </li>
+          <li>
+            <h3>We come take a look</h3>
+            <p>We see the work in person, talk through options, and answer your questions on the spot.</p>
+          </li>
+          <li>
+            <h3>You get a clear quote</h3>
+            <p>What's being done, what it costs, and when we can start — before any work begins.</p>
+          </li>
+          <li>
+            <h3>We do the work</h3>
+            <p>We show up when we say we will, keep the site tidy, and walk the finished job with you.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- GALLERY (hidden until photos are added in config.js) -->
+    <section class="section" id="work" data-show-if="gallery" hidden>
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Recent work</p>
+          <h2>Jobs we've finished lately.</h2>
+        </header>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <!-- REVIEWS (hidden until reviews are added in config.js) -->
+    <section class="section section-tint" id="reviews" data-show-if="reviews" hidden>
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Reviews</p>
+          <h2>What customers say.</h2>
+        </header>
+        <div class="reviews" id="review-list"></div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="section" id="quote">
+      <div class="wrap quote-grid">
+        <div class="quote-info">
+          <p class="eyebrow">Get a quote</p>
+          <h2>Tell us what you need done.</h2>
+          <p>Fill this in and your email app will open with the request ready to send. Prefer to talk? Call or message us.</p>
+
+          <dl class="contact-list">
+            <div>
+              <dt>Phone</dt>
+              <dd><a data-tel href="#quote"><span data-bind="phoneDisplay"></span></a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a data-mail href="#quote"><span data-bind="email"></span></a></dd>
+            </div>
+            <div>
+              <dt>Facebook</dt>
+              <dd><a data-fb href="#quote" target="_blank" rel="noopener">Message us on Facebook</a></dd>
+            </div>
+            <div>
+              <dt>Service area</dt>
+              <dd data-bind="serviceArea"></dd>
+            </div>
+            <div>
+              <dt>Hours</dt>
+              <dd data-bind="hours"></dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="quote-form" id="quote-form" novalidate>
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <p class="error" data-error-for="name">Please enter your name.</p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+              <p class="error" data-error-for="phone">Please enter a phone number we can reach you at.</p>
+            </div>
+            <div class="field">
+              <label for="f-zip">Job address or ZIP <span class="opt">optional</span></label>
+              <input id="f-zip" name="location" type="text" autocomplete="postal-code">
+            </div>
+          </div>
+          <fieldset class="field">
+            <legend>What kind of work?</legend>
+            <div class="chips">
+              <label><input type="checkbox" name="service" value="Exterior &amp; roofing"><span>Exterior &amp; roofing</span></label>
+              <label><input type="checkbox" name="service" value="Remodeling"><span>Remodeling</span></label>
+              <label><input type="checkbox" name="service" value="Handyman &amp; repairs"><span>Handyman &amp; repairs</span></label>
+              <label><input type="checkbox" name="service" value="Concrete &amp; outdoor"><span>Concrete &amp; outdoor</span></label>
+              <label><input type="checkbox" name="service" value="Something else"><span>Something else</span></label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="f-details">Describe the job</label>
+            <textarea id="f-details" name="details" rows="5" required placeholder="e.g. Replace about 40 ft of rotted fence along the back yard"></textarea>
+            <p class="error" data-error-for="details">A sentence or two about the job helps us prepare.</p>
+          </div>
+          <div class="field">
+            <label for="f-when">When would you like it done? <span class="opt">optional</span></label>
+            <select id="f-when" name="timing">
+              <option value="">No preference</option>
+              <option>As soon as possible</option>
+              <option>Within a month</option>
+              <option>In the next few months</option>
+              <option>Just planning ahead</option>
+            </select>
+          </div>
+          <button class="btn btn-accent btn-block" type="submit">Open email to send request</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-tint" id="faq">
+      <div class="wrap faq-wrap">
+        <header class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Common questions.</h2>
+        </header>
+        <div class="faq">
+          <details>
+            <summary>How do I get a quote?</summary>
+            <p>Send the form above, call, or message us on Facebook. For most jobs we'll arrange a time to see the work in person before quoting.</p>
+          </details>
+          <details>
+            <summary>Do you take small jobs?</summary>
+            <p>Yes. Repairs and punch lists are a regular part of our work — you don't need a full remodel to call us.</p>
+          </details>
+          <details>
+            <summary>Can you handle a project that involves several trades?</summary>
+            <p>That's the idea. A bathroom remodel, a new deck and a patched roof can all go through one point of contact.</p>
+          </details>
+          <details>
+            <summary>What areas do you serve?</summary>
+            <p>We work in <span data-bind="serviceArea"></span>. Not sure if you're in range? Ask — it only takes a minute.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div>
+        <p class="footer-name" data-bind="name"></p>
+        <p><span data-bind="serviceArea"></span> · <span data-bind="hours"></span></p>
+        <p data-show-if="licenseLine" data-bind="licenseLine"></p>
+      </div>
+      <div class="footer-links">
+        <a data-tel href="#quote"><span data-bind="phoneDisplay"></span></a>
+        <a data-mail href="#quote"><span data-bind="email"></span></a>
+        <a data-fb href="#quote" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="wrap footer-fine">© <span id="year"></span> <span data-bind="name"></span>. All rights reserved.</div>
+  </footer>
+
+  <!-- Mobile action bar -->
+  <div class="callbar">
+    <a data-tel href="#quote">Call</a>
+    <a class="callbar-accent" href="#quote">Get a quote</a>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
