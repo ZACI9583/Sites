@@ -20,6 +20,16 @@
   $all("[data-mail]").forEach(function (a) { a.href = "mailto:" + S.email; });
   $all("[data-fb]").forEach(function (a) { a.href = S.facebookUrl; });
 
+  if (S.logoSrc) {
+    var brand = document.getElementById("brand");
+    var logo = document.createElement("img");
+    logo.src = S.logoSrc;
+    logo.alt = S.name;
+    logo.className = "brand-logo";
+    brand.textContent = "";
+    brand.appendChild(logo);
+  }
+
   document.getElementById("preview-ribbon").hidden = !S.isPreview;
   document.getElementById("year").textContent = new Date().getFullYear();
 

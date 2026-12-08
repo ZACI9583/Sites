@@ -11,7 +11,7 @@ Website for A's Contractor Services — a static, single-page site (no build ste
 
 ## Before going live
 
-1. Edit `config.js`: replace the placeholder contact details and set `isPreview: false`.
+1. Have the owner confirm the details in `config.js` (hours, licensing line, service area), then set `isPreview: false`. Set `logoSrc` to the owner-approved logo file.
 2. Optional: add project photos to `images/` and list them under `gallery`; add real customer reviews under `reviews`. Those sections stay hidden while empty.
 3. Review the service lists and FAQ answers in `index.html` with the owner.
 

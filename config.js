@@ -3,22 +3,30 @@
  * Everything a non-developer needs to change lives in this one file.
  */
 window.SITE = {
-  // Set to false once the real details below are filled in. While true,
-  // a thin "preview" ribbon is shown at the top of the page.
+  // While true, a thin "preview" ribbon is shown at the top of the page.
+  // Set to false once the owner has reviewed and approved the content.
   isPreview: true,
 
-  name: "A's Contractor Services",
+  name: "A's Contractor Services, LLC",
+  tagline: "Built Right. Built to Last.",
 
-  // --- Contact details (PLACEHOLDERS — replace with the real ones) ---
-  phoneDisplay: "(555) 555-0100",
-  phoneDial: "+15555550100", // digits only, with country code
-  email: "info@example.com", // quote requests are addressed here
-  facebookUrl: "https://www.facebook.com/",
-  serviceArea: "Your City & surrounding areas",
-  hours: "Mon–Sat · 7am–6pm",
+  // --- Contact details (from the public Facebook / BBB listings) ---
+  phoneDisplay: "(816) 558-4670",
+  phoneDial: "+18165584670", // digits only, with country code
+  email: "ascontractorservicesllc@gmail.com", // quote requests go here
+  facebookUrl: "https://www.facebook.com/p/As-Contractor-Services-LLC-61576342126700/",
+  baseCity: "Manhattan, KS",
+  // Confirm exact boundaries (e.g. Junction City) with the owner.
+  serviceArea: "Manhattan, Topeka & Lawrence, KS",
 
-  // Optional. Leave empty ("") to hide the line entirely.
-  licenseLine: "",
+  // Optional — each line stays hidden while empty (""). Fill in only once
+  // the owner confirms them.
+  hours: "",       // e.g. "Mon–Sat · 7am–6pm"
+  licenseLine: "", // e.g. "Licensed & insured · License #12345"
+
+  // Optional. Path to the owner-approved logo file, e.g. "images/logo.png".
+  // While empty, a stand-in mark drawn in the brand colours is used.
+  logoSrc: "",
 
   // Optional project photos. Put image files in /images and list them here.
   // The "Recent work" section stays hidden while this list is empty.
